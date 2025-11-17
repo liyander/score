@@ -1,0 +1,4 @@
+# Firebase cache
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
